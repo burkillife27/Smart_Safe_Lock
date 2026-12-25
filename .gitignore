@@ -1,0 +1,20 @@
+# Local analysis / tooling artifacts
+graphify-out/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+*.bin
+*.elf
+*.hex
+*.map
+build/
